@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/saddamalsalfi/UDMSR/actions/workflows/verify.yml"><img src="https://github.com/saddamalsalfi/UDMSR/actions/workflows/verify.yml/badge.svg" alt="Verify snapshot"></a>
   <a href="https://github.com/saddamalsalfi/UDMSR/releases/tag/v1.0.1"><img src="docs/assets/release.svg" alt="Release 1.0.1"></a>
+  <a href="https://doi.org/10.5281/zenodo.25432581"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25432581.svg" alt="DOI: 10.5281/zenodo.25432581"></a>
   <a href="pyproject.toml"><img src="docs/assets/python.svg" alt="Python 3.12 or newer"></a>
   <a href="LICENSE"><img src="docs/assets/license.svg" alt="Original code: MIT"></a>
 </p>
@@ -114,6 +115,12 @@ The builder requires a **new** output directory. The acceptance suite restores t
 
 Created and maintained by **[Saddam Al-Slfi](https://github.com/saddamalsalfi)**. UDMSR grew out of the HeteroSync research project and can be used independently.
 
-Use [CITATION.cff](CITATION.cff) to cite the software release. For a reproducible mapping claim, also report the **snapshot revision** (1.0), both engine versions, the rule ID and its supporting source records. Release 1.0.1 updates citation metadata without changing the data in 1.0.0.
+**Cite this release** · [CITATION.cff](CITATION.cff)
+
+> Al-Slfi, S. (2026). *UDMSR: Universal Database Metadata and Semantic Mapping Repository* (v1.0.1) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25432581](https://doi.org/10.5281/zenodo.25432581)
+
+Use the version DOI above to identify the exact software you used. For a reference to UDMSR across all versions, use [10.5281/zenodo.25432580](https://doi.org/10.5281/zenodo.25432580).
+
+For a reproducible mapping claim, also report the **snapshot revision** (1.0), both engine versions, the rule ID and its supporting source records. Release 1.0.1 updates citation metadata without changing the data in 1.0.0.
 
 Original code and documentation are [MIT licensed](LICENSE). Imported data and third-party materials have [separate provenance and terms](NOTICE.md).

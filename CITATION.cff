@@ -3,6 +3,7 @@ message: "Please cite this software and identify the snapshot and source evidenc
 title: "UDMSR: Universal Database Metadata and Semantic Mapping Repository"
 type: software
 version: "1.0.1"
+doi: "10.5281/zenodo.25432581"
 date-released: "2026-12-20"
 license: MIT
 abstract: >-
