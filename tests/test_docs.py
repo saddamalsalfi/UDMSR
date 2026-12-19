@@ -24,6 +24,16 @@ class PublicationTests(unittest.TestCase):
         for svg in (ROOT / "docs/assets").glob("*.svg"):
             self.assertEqual(ET.parse(svg).getroot().tag, "{http://www.w3.org/2000/svg}svg")
 
+    def test_archival_metadata(self):
+        citation = (ROOT / "CITATION.cff").read_text("utf8")
+        release_url = f"https://github.com/saddamalsalfi/UDMSR/releases/tag/v{__version__}"
+        self.assertIn(f'url: "{release_url}"', citation)
+        self.assertIn("abstract:", citation)
+        self.assertIn("type: software", citation)
+        self.assertIn(release_url, (ROOT / "README.md").read_text("utf8"))
+        self.assertIn(release_url, (ROOT / "CHANGELOG.md").read_text("utf8"))
+        self.assertIn(__version__, (ROOT / "docs/assets/release.svg").read_text("utf8"))
+
     def test_version_and_repository_metadata(self):
         project = tomllib.loads((ROOT / "pyproject.toml").read_text("utf8"))["project"]
         self.assertEqual(project["version"], __version__)

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/saddamalsalfi/UDMSR/releases/tag/v1.0.1) — 2026-12-20
+
+Citation and archival release for Zenodo. The software citation now includes
+a research abstract, expanded keywords and the exact release link. The CLI
+and package report version 1.0.1. The SQLite database, SQL export, CSV reports
+and research inputs are unchanged from 1.0.0 (snapshot revision 1.0).
+
 ## [1.0.0](https://github.com/saddamalsalfi/UDMSR/releases/tag/v1.0.0) — 2026-12-20
 
 First independent release of the Universal Database Metadata and Semantic Mapping Repository. The research snapshot was collected on 2026-12-19 UTC.

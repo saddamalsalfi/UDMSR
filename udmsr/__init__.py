@@ -5,7 +5,7 @@ from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 DATABASE = Path(__file__).resolve().parent / "data" / "UDMSR.sqlite"
 
 

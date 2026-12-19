@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "udmsr"
-version = "1.0.0"
+version = "1.0.1"
 description = "Offline database metadata and evidence-backed, directional type mappings"
 readme = "README.md"
 requires-python = ">=3.12"
