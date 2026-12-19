@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the snapshot and source evidence used in your research."
+title: "UDMSR: Universal Database Metadata and Semantic Mapping Repository"
+type: software
+version: "1.0.0"
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: "Al-Slfi"
+    given-names: "Saddam"
+    website: "https://github.com/saddamalsalfi"
+repository-code: "https://github.com/saddamalsalfi/UDMSR"
+url: "https://github.com/saddamalsalfi/UDMSR/releases/tag/v1.0.0"
+keywords:
+  - database metadata
+  - semantic mapping
+  - schema migration
+  - data interoperability
+  - type conversion
